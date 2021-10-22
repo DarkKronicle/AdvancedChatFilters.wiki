@@ -1,0 +1,1 @@
+AdvancedChatFilters has a *lot* of features and a *lot* of power. To help this wiki has been created! This wiki will help tackle each feature of filters and Advanced Filters.
